@@ -5,10 +5,10 @@ export const ogImage = {
   url: "/og-image.jpg",
   width: 1200,
   height: 630,
-  alt: "Hanif Nugraha, UI/UX designer and front-end developer",
+  alt: "Hanif Nugraha, UI/UX designer",
 };
 
-export const defaultTitle = "Hanif Nugraha | UI/UX Designer & Front-end Developer";
+export const defaultTitle = "Hanif Nugraha | UI/UX Designer";
 
 export const defaultDescription =
-  "UI/UX designer and front-end developer in Bandung. UX research, Figma, React and Next.js.";
+  "UI/UX designer in Bandung. Shipped client work in e-commerce, brand and front-end, plus published UX research.";

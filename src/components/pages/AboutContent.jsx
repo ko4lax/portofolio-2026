@@ -7,7 +7,7 @@ const about = {
   en: {
     title: "Hi, I'm Hanif",
     intro:
-      "I'm a UI/UX Designer and Front-end Developer completing my Bachelor's degree in Information Systems at the National Institute of Technology Bandung. I bring more than four years of freelance and agency work, alongside a hospitality background that shaped my attention to detail and empathy.",
+      "I'm a UI/UX designer in Bandung, with a degree in Information Systems from the National Institute of Technology Bandung and more than four years of freelance and agency work across e-commerce, architecture and food and beverage brands. A hospitality background shaped the attention to detail and empathy I bring to interfaces.",
     craft:
       "I take products from research, interviews, personas, journey maps, wireframes, and Figma prototypes through to responsive frontends in HTML, CSS, JavaScript, React, Next.js, WordPress, Shopify, and Laravel.",
     experience: "Experience",
@@ -35,7 +35,7 @@ const about = {
   id: {
     title: "Hai, saya Hanif",
     intro:
-      "Saya UI/UX Designer dan Front-end Developer yang sedang menyelesaikan Sarjana Sistem Informasi di Institut Teknologi Nasional Bandung. Saya memiliki pengalaman freelance dan agensi lebih dari empat tahun, ditambah latar hospitality yang membentuk perhatian pada detail dan empati saya.",
+      "Saya UI/UX designer di Bandung dengan gelar Sistem Informasi dari Institut Teknologi Nasional Bandung dan pengalaman freelance serta agensi lebih dari empat tahun pada merek e-commerce, arsitektur, juga food and beverage. Latar hospitality membentuk perhatian pada detail dan empati yang saya bawa ke setiap antarmuka.",
     craft:
       "Saya mengerjakan produk dari riset, wawancara, persona, customer journey, wireframe, dan prototipe Figma hingga frontend responsif dengan HTML, CSS, JavaScript, React, Next.js, WordPress, Shopify, dan Laravel.",
     experience: "Pengalaman",

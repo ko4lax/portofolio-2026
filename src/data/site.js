@@ -1,6 +1,6 @@
 export const site = {
   "name": "Hanif Nahriya Nugraha",
-  "role": "UI/UX Designer & Front-end Developer",
+  "role": "UI/UX Designer",
   "email": "hanifnnugraha@gmail.com",
   "phone": "+62 823-1667-6968",
   "location": "Bandung, West Java, Indonesia",
@@ -79,7 +79,7 @@ export const publications = [
     "kind": "thesis",
     "authors": "Nugraha, H. N. (2026)",
     "title": "Evaluasi Emotional Design Aplikasi dengan Pendekatan Mixed-Method menggunakan Metode PLS-SEM dan Framework Method (Studi Kasus: TikTok Shop)",
-    "venue": "Information Systems, Institut Teknologi Nasional (ITENAS) Bandung",
+    "venue": "Information Systems, Institut Teknologi Nasional Bandung",
     "status": "Thesis · 2026"
   }
 ];
@@ -149,12 +149,12 @@ export const copy = {
       "language": "ID"
     },
     "home": {
-      "availability": "UI/UX Designer | UX Researcher | Frontend Developer | Web Designer",
+      "availability": "UI/UX Designer | UI/UX Specialist | UX Researcher | Frontend Developer",
       "intro": "I design and build digital products that make complex tasks feel clear, useful, and human.",
       "viewProjects": "View Projects",
       "letsTalk": "Let's Talk",
       "skills": "Skills & Experience",
-      "experience": "Currently completing a Bachelor's degree in Information Systems at the National Institute of Technology Bandung. I combine user research, interface design, and frontend development with experience across agency, freelance, hospitality, and academic projects.",
+      "experience": "I'm a UI/UX designer and Information Systems graduate of the National Institute of Technology Bandung, with more than four years of client work behind me. I've shipped storefronts and websites for architecture, coffee and fashion brands, run a UCD redesign tested with 30+ users, and built the front end of a warehouse system across 27 screens.",
       "experienceFacts": [
         [
           "Current",
@@ -169,8 +169,8 @@ export const copy = {
           "The Union Group and The Ritz-Carlton Jakarta"
         ],
         [
-          "Studying",
-          "Information Systems, ITENAS Bandung, expected Oct 2026"
+          "Education",
+          "Information Systems, National Institute of Technology Bandung, 2021 to 2026"
         ]
       ],
       "research": "Research & Publications",
@@ -178,7 +178,7 @@ export const copy = {
       "researchFacts": [
         [
           "Institution",
-          "Information Systems, ITENAS Bandung"
+          "Information Systems, National Institute of Technology Bandung"
         ],
         [
           "Methods",
@@ -289,12 +289,12 @@ export const copy = {
       "language": "EN"
     },
     "home": {
-      "availability": "UI/UX Designer | UX Researcher | Frontend Developer | Web Designer",
+      "availability": "UI/UX Designer | UI/UX Specialist | UX Researcher | Frontend Developer",
       "intro": "Saya merancang dan membangun produk digital yang membuat tugas kompleks terasa jelas, berguna, dan manusiawi.",
       "viewProjects": "Lihat Proyek",
       "letsTalk": "Mari Berdiskusi",
       "skills": "Keahlian & Pengalaman",
-      "experience": "Sedang menyelesaikan gelar Sarjana Sistem Informasi di Institut Teknologi Nasional Bandung. Saya memadukan riset pengguna, desain antarmuka, dan pengembangan frontend melalui pengalaman agensi, freelance, hospitality, dan proyek akademik.",
+      "experience": "Saya UI/UX designer dan lulusan Sistem Informasi Institut Teknologi Nasional Bandung dengan pengalaman kerja klien lebih dari empat tahun. Saya mengerjakan storefront dan website untuk merek arsitektur, kopi, dan fashion, memimpin redesign berbasis UCD yang diuji dengan 30+ pengguna, serta membangun front end sistem gudang untuk 27 layar.",
       "experienceFacts": [
         [
           "Saat ini",
@@ -309,8 +309,8 @@ export const copy = {
           "The Union Group dan The Ritz-Carlton Jakarta"
         ],
         [
-          "Kuliah",
-          "Sistem Informasi, ITENAS Bandung, diperkirakan Okt 2026"
+          "Pendidikan",
+          "Sistem Informasi, Institut Teknologi Nasional Bandung, 2021 sampai 2026"
         ]
       ],
       "research": "Riset & Publikasi",
@@ -318,7 +318,7 @@ export const copy = {
       "researchFacts": [
         [
           "Institusi",
-          "Sistem Informasi, ITENAS Bandung"
+          "Sistem Informasi, Institut Teknologi Nasional Bandung"
         ],
         [
           "Metode",

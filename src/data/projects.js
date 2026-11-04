@@ -318,6 +318,7 @@ export const projects = [
   },
   {
     "slug": "me-lia",
+    "featured": true,
     "title": "Me+Lia — Storefront Redesign",
     "kicker": "WaitWhatWeb · Jul–Sep 2024",
     "year": "2024",
@@ -366,6 +367,7 @@ export const projects = [
   },
   {
     "slug": "warehouse",
+    "featured": true,
     "title": "Dutra Parahyangan Warehouse",
     "kicker": "Capstone · PT Digitalkultur Indonesia · Jun 2025",
     "year": "2025",
@@ -465,6 +467,7 @@ export const projects = [
   },
   {
     "slug": "faza-architect",
+    "featured": true,
     "title": "Faza Architect — Portfolio UI",
     "kicker": "Digitalkultr · Freelance",
     "year": "2024",
