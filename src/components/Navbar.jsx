@@ -184,7 +184,7 @@ export default function Navbar() {
       <div
         id={MENU_ID}
         inert={!isOpen}
-        className={`overflow-hidden border-t border-border bg-background transition-all duration-300 md:hidden ${
+        className={`overflow-hidden border-t border-border bg-background transition-[max-height,opacity] duration-300 md:hidden ${
           isOpen ? "max-h-[420px] opacity-100" : "max-h-0 opacity-0"
         }`}>
         <div className='px-5 pb-6 pt-2'>
