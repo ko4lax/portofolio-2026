@@ -193,7 +193,7 @@ export const copy = {
           "Sofia Umaroh, Asep Rizal Nurjaman"
         ]
       ],
-      "studyTitle": "TikTok Shop — Emotional Design Study",
+      "studyTitle": "TikTok Shop: Emotional Design Study",
       "studyBody": "A mixed-methods study of 193 active users and 5 interviews. The 13-dimension UX-Tips instrument showed acceptable convergent validity, while hedonic UX scored slightly above pragmatic UX in the item-weighted comparison.",
       "stats": {
         "respondents": "Survey respondents",
@@ -333,7 +333,7 @@ export const copy = {
           "Sofia Umaroh, Asep Rizal Nurjaman"
         ]
       ],
-      "studyTitle": "TikTok Shop — Studi Emotional Design",
+      "studyTitle": "TikTok Shop: Studi Emotional Design",
       "studyBody": "Studi mixed-methods terhadap 193 pengguna aktif dan 5 wawancara. Instrumen UX-Tips dengan 13 dimensi menunjukkan validitas konvergen yang memadai, sementara UX hedonic sedikit lebih tinggi daripada UX pragmatic pada perbandingan berbobot item.",
       "stats": {
         "respondents": "Responden survei",

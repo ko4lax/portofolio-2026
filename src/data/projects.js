@@ -1,7 +1,7 @@
 export const projects = [
   {
     "slug": "tiktok-shop",
-    "title": "TikTok Shop — Emotional Design Study",
+    "title": "TikTok Shop: Emotional Design Study",
     "kicker": "Thesis · National Institute of Technology Bandung · 2026",
     "year": "2026",
     "role": "UX Researcher & first author",
@@ -319,7 +319,7 @@ export const projects = [
   {
     "slug": "me-lia",
     "featured": true,
-    "title": "Me+Lia — Storefront Redesign",
+    "title": "Me+Lia: Storefront Redesign",
     "kicker": "WaitWhatWeb · Jul–Sep 2024",
     "year": "2024",
     "role": "UI/UX Designer",
@@ -420,7 +420,7 @@ export const projects = [
   },
   {
     "slug": "waitwhatweb",
-    "title": "WaitWhatWeb — Ten Client Brands",
+    "title": "WaitWhatWeb: Ten Client Brands",
     "kicker": "Agency · 2024",
     "year": "2024",
     "role": "UI/UX Designer & Front-end Developer",
@@ -468,7 +468,7 @@ export const projects = [
   {
     "slug": "faza-architect",
     "featured": true,
-    "title": "Faza Architect — Portfolio UI",
+    "title": "Faza Architect: Portfolio UI",
     "kicker": "Digitalkultr · Freelance",
     "year": "2024",
     "role": "UI/UX Designer",
@@ -513,7 +513,7 @@ export const projects = [
   },
   {
     "slug": "bellrock",
-    "title": "Bellrock Artisan Coffee — Storefront",
+    "title": "Bellrock Artisan Coffee: Storefront",
     "kicker": "Digitalkultr · Freelance",
     "year": "2024",
     "role": "Designer & Front-end Developer",
@@ -630,7 +630,7 @@ export const projects = [
   },
   {
     "slug": "woodcraft",
-    "title": "WoodCraft — House of Wood",
+    "title": "WoodCraft: House of Wood",
     "kicker": "UAS RPL · Software engineering final exam · 2023",
     "year": "2023",
     "role": "Brand and interface design, team of four",
